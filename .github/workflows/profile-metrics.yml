@@ -25,7 +25,7 @@ jobs:
           user: aethertimi-ctrl
           filename: assets/github-metrics.svg
           template: classic
-          base: header, activity, community
+          base: header, community
           config_timezone: Africa/Lagos
           extras_css: |
             svg {
@@ -57,9 +57,6 @@ jobs:
               --color-calendar-graph-day-L3-bg: #C58A55;
               --color-calendar-graph-day-L4-bg: #E0B17D;
             }
-          plugin_activity: yes
-          plugin_activity_limit: 5
-          plugin_activity_days: 14
           output_action: commit
           committer_message: "chore: refresh GitHub profile metrics [skip GitHub Action]"
 
