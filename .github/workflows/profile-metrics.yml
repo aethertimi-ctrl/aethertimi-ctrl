@@ -27,6 +27,36 @@ jobs:
           template: classic
           base: header, activity, community
           config_timezone: Africa/Lagos
+          extras_css: |
+            svg {
+              background-color: #17191C !important;
+              color: #E7E0D6 !important;
+              font-family: Inter, "Segoe UI", Arial, sans-serif !important;
+            }
+            h1, h2 {
+              color: #C58A55 !important;
+              font-family: Inter, "Segoe UI", Arial, sans-serif !important;
+            }
+            .field {
+              color: #E7E0D6 !important;
+            }
+            .field svg {
+              fill: #C58A55 !important;
+            }
+            .activity .issue {
+              color: #D6A16E !important;
+            }
+            .calendar .day {
+              outline-color: rgba(197, 138, 85, 0.18) !important;
+            }
+            :root {
+              --color-calendar-graph-day-bg: #292B2F;
+              --color-calendar-graph-day-border: rgba(197, 138, 85, 0.12);
+              --color-calendar-graph-day-L1-bg: #765236;
+              --color-calendar-graph-day-L2-bg: #A36D43;
+              --color-calendar-graph-day-L3-bg: #C58A55;
+              --color-calendar-graph-day-L4-bg: #E0B17D;
+            }
           plugin_activity: yes
           plugin_activity_limit: 5
           plugin_activity_days: 14
@@ -39,7 +69,23 @@ jobs:
           token: ${{ secrets.METRICS_TOKEN }}
           user: aethertimi-ctrl
           filename: assets/github-languages.svg
+          template: classic
           base: ""
+          extras_css: |
+            svg {
+              background-color: #17191C !important;
+              color: #E7E0D6 !important;
+              font-family: Inter, "Segoe UI", Arial, sans-serif !important;
+            }
+            h1, h2 {
+              color: #C58A55 !important;
+            }
+            .field {
+              color: #E7E0D6 !important;
+            }
+            .field svg {
+              fill: #C58A55 !important;
+            }
           plugin_languages: yes
           plugin_languages_details: bytes-size, percentage
           plugin_languages_limit: 6
