@@ -6,32 +6,50 @@
 
 ### AI Creative Developer · Web Design · Interactive Digital Experiences
 
-I design and build thoughtful digital experiences that help businesses, brands and people show up online with clarity and character.
+**I turn ideas into thoughtful, functional digital experiences.**
 
-From business websites and landing pages to event experiences, WhatsApp stores and shortlet booking platforms, I combine creative direction, modern web tools and AI-assisted workflows to turn ideas into polished, functional products.
+I design and build websites and online experiences for businesses, creators and events — combining creative direction, modern web tools and AI-assisted development to move from concept to launch.
 
-[![Portfolio](https://img.shields.io/badge/Explore%20Portfolio-Aether%20Timi-34313A?style=for-the-badge&logo=vercel&logoColor=white)](https://aether-timi-portfolio.vercel.app)
-[![GitHub](https://img.shields.io/badge/GitHub-aethertimi--ctrl-181717?style=for-the-badge&logo=github)](https://github.com/aethertimi-ctrl)
-[![TikTok](https://img.shields.io/badge/TikTok-%40aethertimi-000000?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@aethertimi)
-[![Email](https://img.shields.io/badge/Email-Let's%20connect-6B5B4B?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aethertimi@gmail.com)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-Visit%20my%20work-B58B61?style=for-the-badge&logo=vercel&logoColor=111315)](https://aether-timi-portfolio.vercel.app)
+[![GitHub](https://img.shields.io/badge/GITHUB-aethertimi--ctrl-292B2D?style=for-the-badge&logo=github&logoColor=white)](https://github.com/aethertimi-ctrl)
+[![TikTok](https://img.shields.io/badge/TIKTOK-%40aethertimi-292B2D?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@aethertimi)
+[![Email](https://img.shields.io/badge/EMAIL-Let's%20connect-B58B61?style=for-the-badge&logo=gmail&logoColor=111315)](mailto:aethertimi@gmail.com)
 
 </div>
 
 ---
 
-## What I do
+## About
 
-- **Business websites & landing pages** — responsive digital homes that communicate value and turn visits into enquiries.
-- **WhatsApp commerce experiences** — product-focused storefronts that make it easier for customers to explore and order.
-- **Event & celebration websites** — custom experiences for birthdays, weddings, proposals and live events.
-- **Booking experiences** — clear, user-friendly shortlet and accommodation discovery flows.
-- **Creative web concepts & templates** — reusable foundations shaped around each project's purpose and identity.
+I'm **Aether Timi**, an AI Creative Developer focused on making digital experiences feel intentional, useful and memorable.
 
-## How I work
+My work spans business websites, landing pages, WhatsApp commerce, event and celebration websites, and booking experiences. I use AI as a creative and development partner — not as a substitute for good judgement. The goal is always a considered result: clear messaging, strong visual hierarchy, responsive layouts and interactions that serve a purpose.
 
-I use AI as a creative and development partner to accelerate exploration and implementation — while keeping the direction intentional. I care about the details that make a website feel considered: visual hierarchy, responsive layouts, useful interactions, performance and a reliable user experience.
+> Design with intention. Build with creativity. Make it memorable.
 
-**Design with intention. Build with creativity. Make it memorable.**
+## What I create
+
+| Focus | What it delivers |
+| --- | --- |
+| **Business websites & landing pages** | Professional online presence, clear service presentation and enquiry-focused journeys. |
+| **WhatsApp commerce** | Product-led storefronts that help customers browse and start conversations. |
+| **Event & celebration websites** | Custom digital experiences for birthdays, weddings, proposals and live events. |
+| **Booking experiences** | Simple discovery and booking-request journeys for shortlets and accommodation. |
+| **Creative concepts & templates** | Reusable website foundations with a distinct visual direction. |
+
+## Selected projects
+
+<div align="center">
+
+| Project | What it is | Link |
+| --- | --- | --- |
+| **Aether Timi Portfolio** | My portfolio and home for selected digital work. | [Live website](https://aether-timi-portfolio.vercel.app) · [Source](https://github.com/aethertimi-ctrl/aether-timi-portfolio) |
+| **ET ET Salon** | A salon website project focused on service presentation and polished visual design. | [Source](https://github.com/aethertimi-ctrl/ET-ET-SALON) |
+| **iRave / Rave Template** | Event website concepts built around music, energy and event information. | [Source](https://github.com/aethertimi-ctrl/rave-template) |
+| **Wedding Template** | A reusable foundation for personal wedding web experiences. | [Source](https://github.com/aethertimi-ctrl/wedding-template) |
+| **Aether Stays** | A shortlet discovery and booking-request platform concept. | [Source](https://github.com/aethertimi-ctrl/aether-stays) |
+
+</div>
 
 ## Tools & technologies
 
@@ -44,27 +62,28 @@ I use AI as a creative and development partner to accelerate exploration and imp
   <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" />
 </p>
 
-## Selected work
+## GitHub activity
 
-A selection of public projects and experiments. More work and live experiences are available through my portfolio.
+<div align="center">
 
-| Project | Focus | |
-| --- | --- | --- |
-| **Aether Timi Portfolio** | My creative development portfolio and digital home. | [Live site](https://aether-timi-portfolio.vercel.app) · [Repository](https://github.com/aethertimi-ctrl/aether-timi-portfolio) |
-| **ET ET Salon** | Salon website concept with a polished service-led experience. | [Repository](https://github.com/aethertimi-ctrl/ET-ET-SALON) |
-| **iRave — Rave Template** | Event-focused website experience and reusable rave template. | [Repository](https://github.com/aethertimi-ctrl/rave-template) |
-| **Wedding Template** | A reusable concept for elegant wedding web experiences. | [Repository](https://github.com/aethertimi-ctrl/wedding-template) |
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=aethertimi-ctrl&show_icons=true&hide_border=true&bg_color=1B1D1F&title_color=D0AD82&text_color=E8E2DA&icon_color=B58B61&rank_icon=github" alt="GitHub profile statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aethertimi-ctrl&layout=compact&hide_border=true&bg_color=1B1D1F&title_color=D0AD82&text_color=E8E2DA" alt="Most used languages" />
 
-## Currently exploring
+<img src="https://streak-stats.demolab.com?user=aethertimi-ctrl&hide_border=true&background=1B1D1F&ring=B58B61&fire=D0AD82&currStreakLabel=E8E2DA&sideLabels=E8E2DA&dates=AAA39A&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub contribution streak" />
 
-- More expressive, accessible and responsive interface design.
-- Interactive websites with purposeful motion and micro-interactions.
-- AI-assisted creative development workflows.
-- Better digital commerce, event and booking experiences.
+</div>
 
-## Let's create something meaningful
+## Current interests
 
-Have a business, event or digital idea that needs a thoughtful online experience?
+- Designing more distinctive, accessible and responsive interfaces.
+- Building purposeful interactions, transitions and micro-interactions.
+- Improving AI-assisted development workflows.
+- Creating useful digital products for commerce, events and bookings.
+- Making projects easier to understand, maintain and launch.
+
+## Let's build something meaningful
+
+Have a business, event or digital idea that deserves a thoughtful online experience? Let's talk.
 
 - **Portfolio:** [aether-timi-portfolio.vercel.app](https://aether-timi-portfolio.vercel.app)
 - **Email:** [aethertimi@gmail.com](mailto:aethertimi@gmail.com)
@@ -73,6 +92,8 @@ Have a business, event or digital idea that needs a thoughtful online experience
 
 <div align="center">
 
-*Your vision. My creativity. One unforgettable digital experience.*
+**Your vision. My creativity. One unforgettable digital experience.**
+
+<sub>© Aether Timi · AI Creative Developer</sub>
 
 </div>
