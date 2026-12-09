@@ -8,10 +8,10 @@
 
 **I turn ideas into thoughtful, functional digital experiences.**
 
-I design and build websites and online experiences for businesses, creators and events — combining creative direction, modern web tools and AI-assisted development to move from concept to launch.
+I design and build purposeful websites for businesses, creators and events — combining creative direction, modern web tools and AI-assisted development to take ideas from concept to launch.
 
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-Visit%20my%20work-B58B61?style=for-the-badge&logo=vercel&logoColor=111315)](https://aether-timi-portfolio.vercel.app)
-[![GitHub](https://img.shields.io/badge/GITHUB-aethertimi--ctrl-292B2D?style=for-the-badge&logo=github&logoColor=white)](https://github.com/aethertimi-ctrl)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-Explore%20my%20work-B58B61?style=for-the-badge&logo=vercel&logoColor=111315)](https://aether-timi-portfolio.vercel.app)
+[![GitHub](https://img.shields.io/badge/GITHUB-Follow%20my%20work-292B2D?style=for-the-badge&logo=github&logoColor=white)](https://github.com/aethertimi-ctrl)
 [![TikTok](https://img.shields.io/badge/TIKTOK-%40aethertimi-292B2D?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@aethertimi)
 [![Email](https://img.shields.io/badge/EMAIL-Let's%20connect-B58B61?style=for-the-badge&logo=gmail&logoColor=111315)](mailto:aethertimi@gmail.com)
 
@@ -19,69 +19,70 @@ I design and build websites and online experiences for businesses, creators and 
 
 ---
 
-## About
+## The creative approach
 
 I'm **Aether Timi**, an AI Creative Developer focused on making digital experiences feel intentional, useful and memorable.
 
-My work spans business websites, landing pages, WhatsApp commerce, event and celebration websites, and booking experiences. I use AI as a creative and development partner — not as a substitute for good judgement. The goal is always a considered result: clear messaging, strong visual hierarchy, responsive layouts and interactions that serve a purpose.
+I bring together visual direction, interface design and AI-assisted development to create digital products that solve real communication and business needs. AI helps accelerate the process; thoughtful design decisions, testing and refinement shape the final result.
 
 > Design with intention. Build with creativity. Make it memorable.
 
-## What I create
+## What I build
 
-| Focus | What it delivers |
+| Service | Outcome |
 | --- | --- |
-| **Business websites & landing pages** | Professional online presence, clear service presentation and enquiry-focused journeys. |
-| **WhatsApp commerce** | Product-led storefronts that help customers browse and start conversations. |
-| **Event & celebration websites** | Custom digital experiences for birthdays, weddings, proposals and live events. |
-| **Booking experiences** | Simple discovery and booking-request journeys for shortlets and accommodation. |
-| **Creative concepts & templates** | Reusable website foundations with a distinct visual direction. |
+| **Business websites & landing pages** | A credible online presence with clear messaging and enquiry-focused journeys. |
+| **WhatsApp commerce** | Product-led storefronts that make it easier for customers to browse and enquire. |
+| **Event & celebration websites** | Distinctive digital experiences for events, birthdays and weddings. |
+| **Booking experiences** | Clear discovery and booking-request journeys for shortlets and accommodation. |
+| **Creative web concepts** | Reusable templates and interactive concepts with a considered visual identity. |
 
-## Selected projects
+## Selected work
 
-<div align="center">
+A selection of website projects and experiments. Open the live portfolio for the broader presentation.
 
-| Project | What it is | Link |
+| Project | Focus | Explore |
 | --- | --- | --- |
-| **Aether Timi Portfolio** | My portfolio and home for selected digital work. | [Live website](https://aether-timi-portfolio.vercel.app) · [Source](https://github.com/aethertimi-ctrl/aether-timi-portfolio) |
-| **ET ET Salon** | A salon website project focused on service presentation and polished visual design. | [Source](https://github.com/aethertimi-ctrl/ET-ET-SALON) |
-| **iRave / Rave Template** | Event website concepts built around music, energy and event information. | [Source](https://github.com/aethertimi-ctrl/rave-template) |
-| **Wedding Template** | A reusable foundation for personal wedding web experiences. | [Source](https://github.com/aethertimi-ctrl/wedding-template) |
-| **Aether Stays** | A shortlet discovery and booking-request platform concept. | [Source](https://github.com/aethertimi-ctrl/aether-stays) |
+| **Aether Timi Portfolio** | Personal portfolio and selected digital work. | [Live website](https://aether-timi-portfolio.vercel.app) · [Source](https://github.com/aethertimi-ctrl/aether-timi-portfolio) |
+| **ET ET Salon** | Salon website concept focused on service discovery and polished presentation. | [View source](https://github.com/aethertimi-ctrl/ET-ET-SALON) |
+| **iRave — Rave Template** | Event website concept built around atmosphere, event details and energy. | [View source](https://github.com/aethertimi-ctrl/rave-template) |
+| **Wedding Template** | A reusable starting point for personal wedding experiences. | [View source](https://github.com/aethertimi-ctrl/wedding-template) |
 
-</div>
-
-## Tools & technologies
+## Tools & workflow
 
 <p>
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/CSS3-663399?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111315" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" />
+  <img src="https://img.shields.io/badge/GitHub-292B2D?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/Vercel-111315?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" />
+  <img src="https://img.shields.io/badge/AI--assisted%20development-B58B61?style=flat-square&logo=openai&logoColor=111315" alt="AI-assisted development" />
 </p>
 
-## GitHub activity & most-used languages
+**How I work:** understand the brief → define the experience → design and build → test across screen sizes → refine and launch.
 
-These cards are generated automatically from GitHub and refreshed daily.
+## GitHub activity
+
+These visual reports are generated automatically and refreshed daily.
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/aethertimi-ctrl/aethertimi-ctrl/main/assets/github-metrics.svg" alt="GitHub profile statistics and recent activity" width="100%" />
+<img src="https://raw.githubusercontent.com/aethertimi-ctrl/aethertimi-ctrl/main/assets/github-metrics.svg" alt="GitHub activity and contribution metrics" width="100%" />
 <img src="https://raw.githubusercontent.com/aethertimi-ctrl/aethertimi-ctrl/main/assets/github-languages.svg" alt="Most-used programming languages across public repositories" width="100%" />
 
 </div>
 
-## Current interests
+## What I'm exploring
 
-- Designing more distinctive, accessible and responsive interfaces.
-- Building purposeful interactions, transitions and micro-interactions.
-- Improving AI-assisted development workflows.
-- Creating useful digital products for commerce, events and bookings.
-- Making projects easier to understand, maintain and launch.
+- More distinctive, accessible and responsive interface systems.
+- Useful interactions, motion and thoughtful micro-interactions.
+- Better AI-assisted design and development workflows.
+- Digital products for commerce, events and booking experiences.
+- Maintainable project structure, performance and launch quality.
 
-## Let's build something meaningful
+## Let's create something meaningful
 
 Have a business, event or digital idea that deserves a thoughtful online experience? Let's talk.
 
