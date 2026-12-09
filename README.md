@@ -62,14 +62,14 @@ My work spans business websites, landing pages, WhatsApp commerce, event and cel
   <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" />
 </p>
 
-## GitHub activity
+## GitHub activity & most-used languages
+
+These cards are generated automatically from GitHub and refreshed daily.
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=aethertimi-ctrl&show_icons=true&hide_border=true&bg_color=1B1D1F&title_color=D0AD82&text_color=E8E2DA&icon_color=B58B61&rank_icon=github" alt="GitHub profile statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aethertimi-ctrl&layout=compact&hide_border=true&bg_color=1B1D1F&title_color=D0AD82&text_color=E8E2DA" alt="Most used languages" />
-
-<img src="https://streak-stats.demolab.com?user=aethertimi-ctrl&hide_border=true&background=1B1D1F&ring=B58B61&fire=D0AD82&currStreakLabel=E8E2DA&sideLabels=E8E2DA&dates=AAA39A&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub contribution streak" />
+<img src="https://raw.githubusercontent.com/aethertimi-ctrl/aethertimi-ctrl/main/assets/github-metrics.svg" alt="GitHub profile statistics and recent activity" width="100%" />
+<img src="https://raw.githubusercontent.com/aethertimi-ctrl/aethertimi-ctrl/main/assets/github-languages.svg" alt="Most-used programming languages across public repositories" width="100%" />
 
 </div>
 
