@@ -34,10 +34,10 @@ h1, h2 {
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="338.12427052963756" height="8" fill="#e34c26"/>
-                    <rect mask="url(#languages-bar)" x="338.12427052963756" y="0" width="61.0082901454858" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="399.13256067512333" y="0" width="48.247205798298744" height="8" fill="#663399"/>
-                    <rect mask="url(#languages-bar)" x="447.3797664734221" y="0" width="12.620233526577938" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="239.6620851470992" height="8" fill="#e34c26"/>
+                    <rect mask="url(#languages-bar)" x="239.6620851470992" y="0" width="108.00462752602596" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="347.6667126731251" y="0" width="96.03447072671078" height="8" fill="#663399"/>
+                    <rect mask="url(#languages-bar)" x="443.70118339983594" y="0" width="16.298816600164074" height="8" fill="#3178c6"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -49,8 +49,8 @@ h1, h2 {
                                 HTML
                             </div>
                             <small>
-                                <div>612 kB</div>
-                                <div>73.51%</div>
+                                <div>335 kB</div>
+                                <div>52.1%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -61,8 +61,8 @@ h1, h2 {
                                 CSS
                             </div>
                             <small>
-                                <div>87.3 kB</div>
-                                <div>10.49%</div>
+                                <div>134 kB</div>
+                                <div>20.88%</div>
                             </small>
                         </div>
                     </section>
@@ -75,8 +75,8 @@ h1, h2 {
                                 JavaScript
                             </div>
                             <small>
-                                <div>110 kB</div>
-                                <div>13.26%</div>
+                                <div>151 kB</div>
+                                <div>23.48%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -88,7 +88,7 @@ h1, h2 {
                             </div>
                             <small>
                                 <div>22.8 kB</div>
-                                <div>2.74%</div>
+                                <div>3.54%</div>
                             </small>
                         </div>
                     </section>
